@@ -1,0 +1,20 @@
+[init]
+	defaultBranch = main
+[pull]
+	rebase = false
+[push]
+	default = current
+[core]
+	editor = nvim
+	autocrlf = input
+	excludesfile = ~/.gitignore_global
+[fetch]
+	prune = true
+[rerere]
+	enabled = true
+[alias]
+	co = checkout
+	br = branch
+	ci = commit
+	st = status --short
+	lg = log --oneline --decorate --graph --all

@@ -1,0 +1,6 @@
+# Install Extension Manager from Ubuntu Software or Flathub if these IDs do not install directly.
+dash-to-dock@micxgx.gmail.com
+blur-my-shell@aunetx
+appindicatorsupport@rgcjonas.gmail.com
+just-perfection-desktop@just-perfection
+system-monitor@gnome-shell-extensions.gcampax.github.com
